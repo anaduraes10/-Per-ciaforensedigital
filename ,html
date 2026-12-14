@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Conheça a Perícia Forense Digital, suas habilidades, formação e possibilidades de carreira.">
+    <title> | Perícia Forense Digital</title>
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="top">
+        <div class="wrap nav">
+            <a class="brand" href="index.html">
+                Viva Sua <span>Profissão</span>
+            </a>
+
+            <nav class="links">
+                <a href="index.html">Início</a>
+                <a href="pages/habilidades.html">Habilidades &amp; Mercado</a>
+                <a href="pages/materiais.html">Materiais &amp; E-book</a>
+                <a href="pages/sobre.html">Sobre o Projeto</a>
+                <a href="pages/contato.html">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+
+        <section class="hero">
+            <div class="hero-content">
+                <div class="eyebrow">
+                    Explore • Aprenda • Planeje
+                </div>
+
+                <h1>
+                    PERÍCIA
+                    <span>FORENSE</span>
+                    <br>
+                    DIGITAL
+                </h1>
+
+                <p>
+                    Descubra como a tecnologia ajuda a analisar evidências digitais e a esclarecer acontecimentos.
+                </p>
+
+                <a class="btn" href="pages/sobre.html">
+                    Explore o projeto →
+                </a>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>
+                O que é
+                <span>Perícia Forense Digital?</span>
+            </h2>
+
+            <p class="lead">
+                É a área que aplica métodos técnicos e científicos para identificar, preservar, analisar e apresentar informações digitais que podem ajudar a esclarecer fatos. Essas informações podem estar em computadores, celulares, mídias, redes e serviços digitais.
+            </p>
+
+            <div class="grid">
+
+                <article class="card">
+                    <div class="symbol">⌕</div>
+                    <h3>Investigar evidências</h3>
+                    <p>
+                        Examinar informações digitais de forma organizada e documentada.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="symbol">▣</div>
+                    <h3>Preservar informações</h3>
+                    <p>
+                        Manter a integridade dos dados e registrar como foram tratados.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="symbol">⚖</div>
+                    <h3>Contribuir com a justiça</h3>
+                    <p>
+                        Produzir análises técnicas claras, imparciais e fundamentadas.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <img
+            alt="Banner do projeto Viva Sua Profissão sobre Perícia Forense Digital"
+            class="photo-banner"
+            src="img/banner-principal.jpg"
+        >
+
+        <section class="section">
+            <h2>
+                Conheça as áreas do
+                <span>portal</span>
+            </h2>
+
+            <div class="grid">
+
+                <a class="card" href="pages/habilidades.html">
+                    <div class="symbol">⌘</div>
+                    <h3>Habilidades &amp; Mercado</h3>
+                    <p>
+                        Conheça competências, formação e possibilidades profissionais.
+                    </p>
+                    <span class="pill">Saiba mais →</span>
+                </a>
+
+                <a class="card" href="pages/materiais.html">
+                    <div class="symbol">▤</div>
+                    <h3>Materiais &amp; E-book</h3>
+                    <p>
+                        Acesse nosso guia introdutório e materiais de estudo.
+                    </p>
+                    <span class="pill">Acessar →</span>
+                </a>
+
+                <a class="card" href="pages/sobre.html">
+                    <div class="symbol">◎</div>
+                    <h3>Sobre o Projeto</h3>
+                    <p>
+                        Entenda a proposta, a equipe e as ferramentas utilizadas.
+                    </p>
+                    <span class="pill">Conheça →</span>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+
+
+           
+                <br>
+                <span class="team">
+                    Integrantes: Ana Clara • Valtenes • Bianca
+                </span>
+            </div>
+
+      
+        </div>
+    </footer>
+
+</body>
+</html>
