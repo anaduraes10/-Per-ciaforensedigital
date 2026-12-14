@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Envie dúvidas e sugestões sobre Perícia Forense Digital para a equipe do Viva Sua Profissão.">
+    <title>Contato | Viva Sua Profissão</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="top">
+        <div class="wrap nav">
+            <a class="brand" href="../index.html">Viva Sua <span>Profissão</span></a>
+            <nav class="links" aria-label="Navegação principal">
+                <a href="../index.html">Início</a>
+                <a href="habilidades.html">Habilidades &amp; Mercado</a>
+                <a href="materiais.html">Materiais &amp; E-book</a>
+                <a href="sobre.html">Sobre o Projeto</a>
+                <a class="active" href="contato.html">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section class="pagehero">
+            <span class="eyebrow">Fale com a nossa equipe</span>
+            <h1>Envie sua <span>mensagem</span></h1>
+            <p class="lead contact-intro">
+                Tem alguma dúvida sobre Perícia Forense Digital ou uma sugestão para o nosso portal?
+                Preencha o formulário. Os campos com asterisco são obrigatórios.
+            </p>
+        </section>
+
+        <!--
+            Para receber mensagens, configure o endereço no FormSubmit.
+            Consulte o arquivo LEIA-ME.txt antes de publicar o site.
+        -->
+        <form class="contact-form"
+              action="https://formsubmit.co/duraesanaclara10@gmail.com"
+              method="POST">
+            <input type="hidden" name="_subject" value="Nova mensagem - Viva Sua Profissão">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="form-group">
+                <label for="nome">Nome (obrigatório)</label>
+                <input type="text" id="nome" name="nome" autocomplete="name"
+                       placeholder="Digite seu nome" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-mail (obrigatório)</label>
+                <input type="email" id="email" name="email" autocomplete="email"
+                       placeholder="seuemail@exemplo.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="assunto">Assunto</label>
+                <select id="assunto" name="assunto">
+                    <option value="Dúvida sobre a profissão">Dúvida sobre a profissão</option>
+                    <option value="Formação e carreira">Formação e carreira</option>
+                    <option value="Sugestão para o site">Sugestão para o site</option>
+                    <option value="Outro assunto">Outro assunto</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="mensagem">Mensagem (obrigatório)</label>
+                <textarea id="mensagem" name="mensagem"
+                          placeholder="Escreva sua dúvida ou sugestão..." required></textarea>
+            </div>
+
+            <button class="btn form-submit" type="submit">Enviar mensagem</button>
+            <p class="form-note">
+                Não envie senhas, documentos pessoais ou informações confidenciais.
+            </p>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <div>
+                <strong>Viva Sua Profissão</strong><br>
+                Explore • Aprenda • Planeje
+            </div>
+            <div>
+                Projeto: Perícia Forense Digital<br>
+                <span class="team">Integrantes: Ana Clara • Valtenes • Bianca</span>
+            </div>
+            <div>Conteúdo educativo para conhecer a profissão.</div>
+        </div>
+    </footer>
+</body>
+</html>
